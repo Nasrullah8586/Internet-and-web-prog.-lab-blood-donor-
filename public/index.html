@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Blood Donor Finder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>Blood Donor Finder</h1>
+  <div class="slogan">
+    <div class="slogan-emoji"><img src="blood-bag.png" alt="Blood Bag" /></div>
+    <p class="slogan-main">"তোমার রক্তে লেখা হয় কারো শেষ বিদায়ের গল্প, আবার কারো নতুন শুরুর গল্প।"</p>
+    <p class="slogan-sub">— Your blood writes someone's final goodbye, and someone's new beginning.</p>
+  </div>
+
+  <div class="layout">
+    <div class="panel">
+      <h2>Find donors</h2>
+
+      <label for="group">Blood group:</label>
+      <select id="group">
+        <option value="">All</option>
+        <option value="A+">A+</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B-">B-</option>
+        <option value="AB+">AB+</option>
+        <option value="AB-">AB-</option>
+        <option value="O+">O+</option>
+        <option value="O-">O-</option>
+      </select>
+
+      <label for="city">City:</label>
+      <input id="city" type="text" placeholder="e.g. Dhaka" />
+
+      <button id="search">Search</button>
+
+      <div class="donate-box">
+        <label for="donateGroup">Who can donate to:</label>
+        <select id="donateGroup">
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select>
+        <button id="donateSearch">Find donors</button>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Add a donor</h2>
+      <form id="addForm">
+        <label for="newName">Name</label>
+        <input id="newName" type="text" required />
+
+        <label for="newGroup">Blood group</label>
+        <select id="newGroup" required>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select>
+
+        <label for="newPhone">Phone</label>
+        <input id="newPhone" type="text" required />
+
+        <label for="newCity">City</label>
+        <input id="newCity" type="text" required />
+
+        <label for="newEmail">Email (optional)</label>
+        <input id="newEmail" type="email" />
+
+        <button type="submit">Add donor</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="results"></div>
+
+  <script type="module" src="js/client/app.js"></script>
+</body>
+</html>

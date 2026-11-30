@@ -1,0 +1,4 @@
+node_modules/
+data/donors.db
+.env
+.DS_Store
